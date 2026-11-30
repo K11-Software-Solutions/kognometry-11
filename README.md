@@ -5,7 +5,7 @@
 
 **Understand how learners think. Measure how well AI helps them learn.**
 
-> Version 0.1 (draft) · November 2026 · Kavita Jadhav, [K11 Software Solutions](https://k11softwaresolutions.com)
+> Version 0.1.1 (draft) · November 2026 · Kavita Jadhav, [K11 Software Solutions](https://k11softwaresolutions.com)
 
 <p align="center"><img src="assets/kognometry_research_poster.png" alt="Kognometry 11 research poster: problem, the 11 dimensions K01 Perception to K11 Responsible Decision-Making, a method with two tracks (learners formative, EdTech AI evaluative), safeguards, foundations, and status and validation plan." width="640"></p>
 
@@ -186,17 +186,18 @@ Kognometry 11 and the [K11 AI quality framework (Key Dimensions 11)](https://git
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 0.1.1 | November 2026 | Title updated to Key Cognitive Capabilities Framework for EdTech AI and Learners; the name explained (K for Key cognitive capabilities); DOI, citation metadata and posters added. Framework content unchanged |
 | 0.1 | November 2026 | First draft, archived on Zenodo with DOI [10.5281/zenodo.24668842](https://doi.org/10.5281/zenodo.24668842): 11 dimensions on two tracks (learners and EdTech AI), attribution to the DeepMind cognitive taxonomy, AI evaluation tasks and cycle, research alignment, responsible-use principles and validation plan |
 
 ## Citing Kognometry 11
 
-> Jadhav, K. (2026). *Kognometry 11: Key Cognitive Capabilities Framework for EdTech AI and Learners* (Version 0.1). K11 Software Solutions. https://doi.org/10.5281/zenodo.24668842
+> Jadhav, K. (2026). *Kognometry 11: Key Cognitive Capabilities Framework for EdTech AI and Learners* (Version 0.1.1). K11 Software Solutions. https://doi.org/10.5281/zenodo.24668842
 
 ```bibtex
 @misc{jadhav_2026_kognometry11,
   author    = {Jadhav, Kavita},
   title     = {Kognometry 11: Key Cognitive Capabilities Framework for EdTech AI and Learners},
-  version   = {0.1},
+  version   = {0.1.1},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.24668842},
