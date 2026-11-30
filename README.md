@@ -21,6 +21,8 @@ Using one set of dimensions for both lets a school or product team see where an 
 
 **Attribution.** Dimensions K01–K10 are adapted from Google DeepMind's cognitive taxonomy for measuring progress toward artificial general intelligence ([Burnell & Kelly, 2026](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/measuring-agi-cognitive-framework/)). DeepMind developed the taxonomy to evaluate general-purpose AI systems, grounded in human cognitive science. Kognometry 11 focuses the AI track on education, adds a learner track with every definition rewritten for education, and adds **K11, Responsible Decision-Making**.
 
+Kognometry 11 is an independent work by K11 Software Solutions and is not affiliated with or endorsed by Google DeepMind.
+
 ## The 11 dimensions at a glance
 
 | ID | Dimension | Adapted from (DeepMind) | For learners | For EdTech AI |
