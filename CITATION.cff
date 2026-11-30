@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Kognometry 11, please cite it as below."
+title: "Kognometry 11: Cognitive Capability Framework for EdTech AI and Learners"
+version: "0.1"
+date-released: 2026-11-29
+license: CC-BY-4.0
+type: dataset
+authors:
+  - family-names: Jadhav
+    given-names: Kavita
+    affiliation: K11 Software Solutions
+repository-code: "https://github.com/K11-Software-Solutions/kognometry-11"
+url: "https://k11softwaresolutions.com"
+keywords:
+  - EdTech
+  - AI in education
+  - cognitive assessment
+  - AI evaluation
