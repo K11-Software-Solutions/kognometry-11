@@ -1,5 +1,6 @@
 # Kognometry 11: Cognitive Capability Framework for EdTech AI and Learners
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24668842.svg)](https://doi.org/10.5281/zenodo.24668842)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 **Understand how learners think. Measure how well AI helps them learn.**
@@ -183,11 +184,23 @@ Kognometry 11 and the [K11 AI quality framework (Key Dimensions 11)](https://git
 
 | Version | Date | Changes |
 | --- | --- | --- |
-| 0.1 | November 2026 | First draft: 11 dimensions on two tracks (learners and EdTech AI), attribution to the DeepMind cognitive taxonomy, AI evaluation tasks and cycle, research alignment, responsible-use principles and validation plan |
+| 0.1 | November 2026 | First draft, archived on Zenodo with DOI [10.5281/zenodo.24668842](https://doi.org/10.5281/zenodo.24668842): 11 dimensions on two tracks (learners and EdTech AI), attribution to the DeepMind cognitive taxonomy, AI evaluation tasks and cycle, research alignment, responsible-use principles and validation plan |
 
 ## Citing Kognometry 11
 
-> Jadhav, K. (2026). *Kognometry 11: Cognitive Capability Framework for EdTech AI and Learners* (Version 0.1). K11 Software Solutions. https://github.com/K11-Software-Solutions/kognometry-11
+> Jadhav, K. (2026). *Kognometry 11: Cognitive Capability Framework for EdTech AI and Learners* (Version 0.1). K11 Software Solutions. https://doi.org/10.5281/zenodo.24668842
+
+```bibtex
+@misc{jadhav_2026_kognometry11,
+  author    = {Jadhav, Kavita},
+  title     = {Kognometry 11: Cognitive Capability Framework for EdTech AI and Learners},
+  version   = {0.1},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24668842},
+  url       = {https://doi.org/10.5281/zenodo.24668842}
+}
+```
 
 ## License
 
