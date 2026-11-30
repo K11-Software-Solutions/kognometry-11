@@ -6,6 +6,8 @@
 
 > Version 0.1 (draft) · November 2026 · Kavita Jadhav, [K11 Software Solutions](https://k11softwaresolutions.com)
 
+<p align="center"><img src="assets/kognometry_poster.png" alt="Kognometry 11 poster: a cognitive capability framework for EdTech AI and learners. Lists the 11 dimensions K01 Perception to K11 Responsible Decision-Making, and two tracks: learners (formative) and EdTech AI (evaluative)." width="640"></p>
+
 ---
 
 ## Overview
