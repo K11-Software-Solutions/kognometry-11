@@ -1,4 +1,4 @@
-# Kognometry 11: Cognitive Capability Framework for EdTech AI and Learners
+# Kognometry 11: Key Cognitive Capabilities Framework for EdTech AI and Learners
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24668842.svg)](https://doi.org/10.5281/zenodo.24668842)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
@@ -15,7 +15,7 @@
 
 ## Overview
 
-Kognometry 11 is a cognitive capability framework for education. It defines 11 Key cognitive dimensions and applies them to two subjects:
+Kognometry 11 is a Key cognitive capabilities framework for education. It defines 11 Key cognitive capabilities and applies them to two subjects:
 
 - **Learners:** how a learner perceives, focuses, remembers, reasons, reflects, plans, solves problems, works with others and makes decisions, and how those capabilities grow over time.
 - **EdTech AI:** AI tutors, hint engines, feedback generators and adaptive learning engines, and whether they have the capabilities needed to teach well.
@@ -28,7 +28,7 @@ Using one set of dimensions for both lets a school or product team see where an 
 
 Kognometry 11 is an independent work by K11 Software Solutions and is not affiliated with or endorsed by Google DeepMind.
 
-**The name.** Kognometry = *cognition* + *metry* (measurement): the measurement of cognition across 11 Key cognitive dimensions. The **K** also stands for **Key**, so K01–K11 are the Key cognitive dimensions, and it links Kognometry to the K11 family of frameworks.
+**The name.** Kognometry = *cognition* + *metry* (measurement): the measurement of cognition across 11 Key cognitive capabilities. The **K** also stands for **Key**, so K01–K11 are the Key cognitive capabilities, and it links Kognometry to the K11 family of frameworks.
 
 ## The 11 dimensions at a glance
 
@@ -190,12 +190,12 @@ Kognometry 11 and the [K11 AI quality framework (Key Dimensions 11)](https://git
 
 ## Citing Kognometry 11
 
-> Jadhav, K. (2026). *Kognometry 11: Cognitive Capability Framework for EdTech AI and Learners* (Version 0.1). K11 Software Solutions. https://doi.org/10.5281/zenodo.24668842
+> Jadhav, K. (2026). *Kognometry 11: Key Cognitive Capabilities Framework for EdTech AI and Learners* (Version 0.1). K11 Software Solutions. https://doi.org/10.5281/zenodo.24668842
 
 ```bibtex
 @misc{jadhav_2026_kognometry11,
   author    = {Jadhav, Kavita},
-  title     = {Kognometry 11: Cognitive Capability Framework for EdTech AI and Learners},
+  title     = {Kognometry 11: Key Cognitive Capabilities Framework for EdTech AI and Learners},
   version   = {0.1},
   year      = {2026},
   publisher = {Zenodo},

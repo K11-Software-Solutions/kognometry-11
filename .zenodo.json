@@ -1,9 +1,9 @@
 {
-  "title": "Kognometry 11: Cognitive Capability Framework for EdTech AI and Learners",
+  "title": "Kognometry 11: Key Cognitive Capabilities Framework for EdTech AI and Learners",
   "version": "0.1",
   "upload_type": "publication",
   "publication_type": "other",
-  "description": "<p>Kognometry 11 is a cognitive capability framework for education. It defines 11 cognitive dimensions and applies them on two tracks: formative assessment for learners, and capability evaluation for EdTech AI (AI tutors, hint engines, feedback generators and adaptive learning engines).</p><p>Dimensions K01–K10 are adapted from Google DeepMind's cognitive taxonomy for measuring progress toward AGI (Burnell &amp; Kelly, 2026). K11, Responsible Decision-Making, is new. The framework is aligned with CHC theory, CASEL and OECD PISA, and includes responsible-use principles for children's data, fairness and accessibility, plus a validation plan.</p><p>Draft v0.1: a conceptual framework, not yet validated. Not for high-stakes use.</p>",
+  "description": "<p>Kognometry 11 is a Key cognitive capabilities framework for education. It defines 11 Key cognitive capabilities and applies them on two tracks: formative assessment for learners, and capability evaluation for EdTech AI (AI tutors, hint engines, feedback generators and adaptive learning engines).</p><p>Dimensions K01–K10 are adapted from Google DeepMind's cognitive taxonomy for measuring progress toward AGI (Burnell &amp; Kelly, 2026). K11, Responsible Decision-Making, is new. The framework is aligned with CHC theory, CASEL and OECD PISA, and includes responsible-use principles for children's data, fairness and accessibility, plus a validation plan.</p><p>Draft v0.1: a conceptual framework, not yet validated. Not for high-stakes use.</p>",
   "creators": [
     {
       "name": "Jadhav, Kavita",
